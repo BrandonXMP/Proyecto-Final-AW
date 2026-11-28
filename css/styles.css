@@ -20,3 +20,23 @@ body {
     font-size: 1rem;
     font-family: 'special', cursive;
 }
+#inicio {
+    background-image: url('../images/hero-background.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+
+}
+    /* Login  */
+#login-container {
+    max-width: 480px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
