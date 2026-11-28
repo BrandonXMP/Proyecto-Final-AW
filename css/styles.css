@@ -1,0 +1,22 @@
+@font-face {
+    font-family: Danfo;
+    src: url(../fonts/Danfo.ttf);
+}
+@font-face {
+    font-family: Power;
+    src: url(../fonts/Power.ttf);
+}
+@font-face {
+    font-family: Kawai;
+    src: url(../fonts/kawai.ttf);
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'special', cursive;
+}
