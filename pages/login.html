@@ -29,13 +29,13 @@
             <div class="col-md-6 bg-panel-gray d-flex justify-content-center align-items-center p-4">
                 <div class="login-box w-100">
                     <h2 class="fw-bold mb-4">Ingresar</h2>
-                    <form>
+                    <form id="formulario">
                         <div class="mb-3">
-                            <input type="email" class="form-control custom-input" placeholder="Ingresa tu correo electrónico" required>
+                            <input type="email" class="form-control custom-input" placeholder="Ingresa tu correo electrónico" id="email" required>
                         </div>
 
                         <div class="mb-4">
-                            <input type="password" class="form-control custom-input" placeholder="Ingresa tu contraseña" required>
+                            <input type="password" class="form-control custom-input" placeholder="Ingresa tu contraseña" id="password" required>
                         </div>
 
                         <div class="d-flex justify-content-between gap-3">
@@ -48,6 +48,8 @@
 
         </div>
     </div>
+    <script src="../js/sha256.js"></script>
+    <script src="../js/login.js"></script>
     <script src="../js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
