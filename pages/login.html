@@ -29,6 +29,7 @@
             <div class="col-md-6 bg-panel-gray d-flex justify-content-center align-items-center p-4">
                 <div class="login-box w-100">
                     <h2 class="fw-bold mb-4">Ingresar</h2>
+
                     <form id="formulario">
                         <div class="mb-3">
                             <input type="email" class="form-control custom-input" placeholder="Ingresa tu correo electrónico" id="email" required>
@@ -42,11 +43,14 @@
                             <button type="button" class="btn btn-light custom-btn w-50" onclick="window.location.href='register.html'">Registrarse</button>
                             <button type="submit" class="btn btn-dark custom-btn w-50">Acceder</button>
                         </div>
+                        <p id="mensaje" class=" text-black">Ingrese sus credenciales para acceder.</p>
+                        <button id="cerrarSesion" class="btn btn-light custom-btn w-50 ocultarBoton">Cerrar sesión</button>
                     </form>
                 </div>
             </div>
-
         </div>
+        
+
     </div>
     <script src="../js/sha256.js"></script>
     <script src="../js/login.js"></script>
