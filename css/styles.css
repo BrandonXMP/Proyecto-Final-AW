@@ -4,13 +4,12 @@
 }
 @font-face {
     font-family: Power;
-    src: url(../fonts/Power.ttf);
+    src: url(../fonts/SuperPower.ttf);
 }
 @font-face {
     font-family: Kawai;
     src: url(../fonts/kawai.ttf);
 }
-
 html {
     font-size: 16px;
     scroll-behavior: smooth;
@@ -18,10 +17,28 @@ html {
 
 body {
     font-size: 1rem;
-    font-family: 'special', cursive;
+    font-family: 'Kawai', cursive;
+    letter-spacing: 0.10rem;
 }
-#logo {
+h1 {
     font-family: 'Danfo', cursive;
     font-size: 2rem;
+    color: #fff;
+}
+#navbar {
+    background-color: #000000;
+    filter: invert(100%);
+}
+
+#boton-registro {
+    color: #fff;
+    background-color: #810100;
+}
+
+#boton-acceso {
+    color: #fff;
+}
+
+#boton-perfil {
     color: #fff;
 }
