@@ -4,14 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon">
-    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-    
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="shortcut icon" href="../icons/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back" />
     <title>Login</title>
 </head>
 <body>
-    <script src="js/bootstrap.bundle.min.js"></script>
+    <div class="container-fluid p-0">
+        <div class="row g-0 min-vh-100">
+            <div class="col-md-6 bg-white position-relative d-flex justify-content-center align-items-center p-4">
+                <a href="../index.html" class="back-btn text-dark position-absolute top-0 start-0 m-4" aria-label="Volver">
+                    <span class="material-symbols-outlined">
+                    arrow_back
+                    </span>
+                </a>
+                <div class="logo-placeholder accordion-collapse collapse show text-center">
+                    <img src="../icons/favicon.svg" alt="Logo de Pibble fashion" width="100" height="100">
+                    <h1 class="mt-3">Pibble Fashion</h1>
+                </div>
+            </div>
+
+            <div class="col-md-6 bg-panel-gray d-flex justify-content-center align-items-center p-4">
+                <div class="login-box w-100">
+                    <h2 class="fw-bold mb-4">Ingresar</h2>
+
+                    <form id="formulario">
+                        <div class="mb-3">
+                            <input type="email" class="form-control custom-input" placeholder="Ingresa tu correo electrónico" id="email" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="password" class="form-control custom-input" placeholder="Ingresa tu contraseña" id="password" required>
+                        </div>
+
+                        <div class="d-flex justify-content-between gap-3">
+                            <button type="button" class="btn btn-light custom-btn w-50" onclick="window.location.href='register.html'">Registrarse</button>
+                            <button type="submit" class="btn btn-dark custom-btn w-50">Acceder</button>
+                        </div>
+                        <p id="mensaje" class=" text-black">Ingrese sus credenciales para acceder.</p>
+                        <button id="cerrarSesion" class="btn btn-light custom-btn w-50 ocultarBoton">Cerrar sesión</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+
+    </div>
+    <script src="../js/sha256.js"></script>
+    <script src="../js/login.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
