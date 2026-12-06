@@ -36,6 +36,14 @@
 
                         <div class="mb-4">
                             <input type="password" class="form-control custom-input" placeholder="Ingresa tu contraseña" required>
+
+                    <form id="formulario">
+                        <div class="mb-3">
+                            <input type="email" class="form-control custom-input" placeholder="Ingresa tu correo electrónico" id="email" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="password" class="form-control custom-input" placeholder="Ingresa tu contraseña" id="password" required>
                         </div>
 
                         <div class="d-flex justify-content-between gap-3">
@@ -48,6 +56,17 @@
 
         </div>
     </div>
+                        <p id="mensaje" class=" text-black">Ingrese sus credenciales para acceder.</p>
+                        <button id="cerrarSesion" class="btn btn-light custom-btn w-50 ocultarBoton">Cerrar sesión</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+
+    </div>
+    <script src="../js/sha256.js"></script>
+    <script src="../js/login.js"></script>
     <script src="../js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
