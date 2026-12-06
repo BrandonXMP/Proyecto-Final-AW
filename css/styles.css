@@ -4,11 +4,15 @@
 }
 @font-face {
     font-family: Power;
-    src: url(../fonts/Power.ttf);
+    src: url(../fonts/SuperPower.ttf);
 }
 @font-face {
     font-family: Kawai;
     src: url(../fonts/kawai.ttf);
+}
+@font-face {
+    font-family: Averia;
+    src: url(../fonts/AveriaSansLibre-Regular.ttf);
 }
 
 html {
@@ -18,6 +22,20 @@ html {
 
 body {
     font-size: 1rem;
+    font-family: 'Averia', cursive;
+}
+
+.navbar-brand {
+    font-family: 'Kawai', cursive;
+    }
+
+h1{
+    font-family: 'Kawai', cursive;
+    letter-spacing: 5px;
+}
+    h2{
+    font-family: 'Averia', cursive;
+    }
     font-family: 'special', cursive;
 }
 #inicio {
