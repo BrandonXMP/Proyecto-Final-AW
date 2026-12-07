@@ -1,51 +1,58 @@
-@font-face {
-    font-family: Danfo;
-    src: url(../fonts/Danfo.ttf);
-}
-@font-face {
-    font-family: Power;
-    src: url(../fonts/SuperPower.ttf);
-}
-@font-face {
-    font-family: Kawai;
-    src: url(../fonts/kawai.ttf);
-}
-@font-face {
-    font-family: Averia;
-    src: url(../fonts/AveriaSansLibre-Regular.ttf);
+#carrito {
+    background-color: #b10100;
 }
 
-html {
-    font-size: 16px;
-    scroll-behavior: smooth;
+.cantidad-carrito {
+    display: inline-block;
+    min-width: 40px;
+    text-align: center;
+    color: #edebdd;
 }
 
-body {
-    font-size: 1rem;
-    font-family: 'Averia', cursive;
+.subtotal-carrito {
+    min-width: 100px;
+    text-align: right;
 }
 
-.navbar-brand {
-    font-family: 'Kawai', cursive;
-    }
+.text-end {
+    color: #1b1717;
+    font-family: 'Power', sans-serif;
+}
 
-h1{
-    font-family: 'Kawai', cursive;
-    letter-spacing: 5px;
+#imagenProductoSection,
+#informacionProducto {
+    flex: 1 1 0;
+    border-radius: 20px;
 }
-    h2{
-    font-family: 'Averia', cursive;
-    }
-    font-family: 'special', cursive;
-}
-#inicio {
-    background-image: url('../images/hero-background.jpg');
-    background-size: cover;
-    background-position: center;
-    padding: 100px 0;
 
+#imagenProductoSection {
+    background-color: #1b1717;
 }
-    /* Login  */
+
+#imagenProducto {
+    max-height: 400px;
+    object-fit: contain;
+}
+
+#informacionProducto {
+    background-color: #1b171783;
+    padding: 20px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+#precioProducto {
+    font-family: 'Power', sans-serif;
+}
+
+#footer {
+    background-color: #1b1717;
+    color: #edebdd;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: auto;
+}
+
 #login-container {
     max-width: 480px;
     margin: 50px auto;

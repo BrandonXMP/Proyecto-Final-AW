@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="shortcut icon" href="../icons/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+    
+    <title>Carrito de Compras</title>
+</head>
+<body>
+    
+    <nav id="navbar" class="navbar navbar-dark">
+        <div class="container flex-wrap gap-2">
+            <a class="navbar-brand d-flex align-items-center" href="catalog.html">
+                <img src="../icons/favicon.svg" alt="Logo de Pibble Fashion" width="50" height="50" class="me-2">
+                Pibble Fashion
+            </a>
+
+            <p class="navbar-text mb-0 me-auto">Bienvenid@, <span id="nombreUsuario"></span></p>
+
+            <div class="d-flex align-items-center gap-3">
+                <a class="nav-link" href="catalog.html">Catálogo</a>
+                <button id="btnCerrarSesion" type="button" class="btn btn-outline-light btn-sm">Cerrar sesión</button>
+            </div>
+        </div>
+    </nav>
+     <section class="container my-4">
+            <h2>
+                <h1 class="display-4 p-3">Carrito de Compras</h1>
+                <span id="carrito" class="fs-5 text-light"></span>
+            </h2>
+            
+            <article id="contenidoCarrito" class="mt-4"></article>
+            
+            <article class="mt-4">
+                <button id="vaciarBtn" class="btn btn-danger">Vaciar carrito</button>
+            </article>
+        </section>
+    <header>
+    </header>
+    <main class="profile-section">
+        <div class="container text-center">
+
+            <div id="carritoProductos" class="mt-4">
+                <!--(( Aca van productos del carrito ))-->
+            </div>
+        </div>
+    </main>
+    <script src="../js/nav.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

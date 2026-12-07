@@ -4,56 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon">
-    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_back" />
-    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="shortcut icon" href="../icons/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+    
     <title>Perfil</title>
 </head>
 <body>
-    <div class="container-fluid p-0">
-        <div class="row g-0 min-vh-100">
-            <div class="col-md-6 bg-white position-relative d-flex justify-content-center align-items-center p-4">
-                <a href="../index.html" class="back-btn text-dark position-absolute top-0 start-0 m-4" aria-label="Volver">
-                    <span class="material-symbols-outlined">
-                    arrow_back
-                    </span>
+    <header>
+        <nav id="navbar" class="navbar navbar-dark">
+            <div class="container flex-wrap gap-2">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="../icons/favicon.svg" alt="Logo de Pibble Fashion" width="50" height="50" class="me-2">
+                    Pibble Fashion
                 </a>
-                <div class="logo-placeholder accordion-collapse collapse show text-center">
-                    <img src="../icons/favicon.svg" alt="Logo de Pibble fashion" width="100" height="100">
-                    <h1 class="mt-3">Pibble Fashion</h1>
-                </div>
+
+                <p class="navbar-text mb-0 me-auto">Bienvenid@, <span id="nombreUsuario"></span></p>
+
+                <button id="btnCerrarSesion" type="button" class="btn btn-outline-light btn-sm">Cerrar sesión</button>
             </div>
-
-            <div class="col-md-6 bg-panel-gray d-flex justify-content-center align-items-center p-4">
-                <div class="login-box w-100">
-                    <h2 class="fw-bold mb-4">Perfil</h2>
-                    <form id="formulario">
-                        <div class="mb-3">
-                            <input type="text" class="form-control custom-input" placeholder="Nombre completo" id="nombre" required>
-                        </div>
-
-                        <div class="mb-3">
-                            <input type="email" class="form-control custom-input" placeholder="Correo electrónico" id="email" required>
-                        </div>
-
-                        <div class="mb-4">
-                            <input type="password" class="form-control custom-input" placeholder="Contraseña" id="password" required>
-                        </div>
-
-                        <div class="d-flex justify-content-between gap-3">
-                            <button type="button" id="cerrarSesion" class="btn btn-light custom-btn w-50">Cerrar sesión</button>
-                            <button type="submit" class="btn btn-dark custom-btn w-50">Actualizar perfil</button>
-                        </div>
-                    </form>
-                </div>
+        </nav>
+    </header>
+    <section class="profile-section  mt-4">
+        <div class="container text-center">
+            <h1 class="display-4">Perfil de Usuario</h1>
+            <p class="lead">Bienvenido a tu perfil, aquí puedes ver tu información personal.</p>
+            <div id="informacionUsuario" class="mt-4">
+                <p><strong>Nombre:</strong> <span id="nombreUsuario"></span></p>
+                <p><strong>Correo:</strong> <span id="correoUsuario"></span></p>
+                <p><strong>Rol:</strong> <span id="rolUsuario"></span></p>
             </div>
-
         </div>
-
-    <script src="../js/sha256.js"></script>
+    </section>
+    <script src="../js/nav.js"></script>
     <script src="../js/profile.js"></script>
     <script src="../js/bootstrap.bundle.min.js"></script>
 </body>
