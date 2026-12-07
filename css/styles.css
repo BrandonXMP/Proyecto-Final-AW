@@ -104,3 +104,10 @@ h1, h2, p,
     #precioProducto {
         font-family: 'Power', sans-serif;
     }
+#footer {
+    background-color: #1b1717;
+    color: #edebdd;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: auto;
+}
