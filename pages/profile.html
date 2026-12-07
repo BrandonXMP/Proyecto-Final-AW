@@ -4,14 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon">
-    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="shortcut icon" href="../icons/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
     
     <title>Perfil</title>
 </head>
 <body>
-    <script src="js/bootstrap.bundle.min.js"></script>
+    <nav id="nav-bar" class="navbar navbar-expand-lg navbar-dark bg-black ">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../icons/favicon.svg" alt="Logo de Pibble fashion" width="50" height="50" class="d-inline-block vertical-align-center me-2"> Pibble Fashion
+            </a>
+            <p class="navbar-text text-white ms-3">Bienvenid@, <span id="nombreUsuario"></span></p>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" id="cerrarSesion" href="../pages/register.html">Cerrar sesión</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="profile-section">
+        <div class="container text-center">
+            <h1 class="display-4">Perfil de Usuario</h1>
+            <p class="lead">Bienvenido a tu perfil, aquí puedes ver tu información personal.</p>
+            <div id="informacionUsuario" class="mt-4">
+                <p><strong>Nombre:</strong> <span id="nombreUsuario"></span></p>
+                <p><strong>Correo:</strong> <span id="correoUsuario"></span></p>
+                <p><strong>Rol:</strong> <span id="rolUsuario"></span></p>
+            </div>
+        </div>
+    </section>
+    <script src="../js/profile.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

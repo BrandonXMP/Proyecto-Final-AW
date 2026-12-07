@@ -36,6 +36,7 @@ h1{
     h2{
     font-family: 'Averia', cursive;
     }
+
 #inicio {
     background-image: url('../images/hero-background.jpg');
     background-size: cover;
@@ -56,3 +57,17 @@ h1{
     left: 50%;
     transform: translate(-50%, -50%);
 }
+#mensaje{
+		width:90%;
+		line-height:25px;
+		padding:10px;
+		margin:10px auto;
+	}
+.ocultarBoton{
+	display: none;
+}
+
+.mostrarBoton{
+	display: block;
+}
+	
