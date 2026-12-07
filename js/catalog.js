@@ -27,7 +27,7 @@ async function cargarProductos(categoria = 'womens-dresses') {
       const imagen = p.thumbnail || p.images?.[0] || '';
       const datos = JSON.stringify({ id: p.id, title: p.title, price: p.price, image: imagen }).replace(/'/g, '&#39;');
 
-      contenedor.innerHTML += `<div class="col-md-3">
+      contenedor.innerHTML += `<div class="col-md-6 col-lg-3">
                                 <div class="card shadow-sm h-100">
                                   <img src="${imagen}" class="card-img-top p-3" style="height:200px;object-fit:contain" alt="${p.title}">
                                   <div class="card-body d-flex flex-column">

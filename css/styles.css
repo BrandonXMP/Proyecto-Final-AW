@@ -61,4 +61,20 @@ h1, h2, p,
 
 #carrito {
     background-color: #b10100;
-}
+    }
+        .cantidad-carrito {
+        display: inline-block;
+        min-width: 40px;
+        text-align: center;
+        color: #edebdd;
+    }
+
+    .subtotal-carrito {
+        min-width: 100px;
+        text-align: right;
+    }
+    .text-end {
+        color: #1b1717;
+        font-family: 'Power', sans-serif;
+        
+    }
