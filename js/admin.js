@@ -6,7 +6,7 @@ document.getElementById('carrito').innerText = carrito.length;
 
 const contenedor = document.getElementById('productos');
 
-async function cargarProductos(categoria = 'all') {
+async function cargarProductos(categoria = 'womens-dresses') {
   contenedor.innerHTML = '<div class="text-center">Cargando productos...</div>';
 
   try {
