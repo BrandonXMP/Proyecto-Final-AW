@@ -78,3 +78,29 @@ h1, h2, p,
         font-family: 'Power', sans-serif;
         
     }
+
+    #imagenProductoSection,
+    #informacionProducto {
+        flex: 1 1 0;
+        border-radius: 20px;
+    }
+
+    #imagenProductoSection {
+        background-color: #1b1717;
+    }
+
+    #imagenProducto {
+        max-height: 400px;
+        object-fit: contain;
+    }
+
+    #informacionProducto {
+        background-color: #1b171783;
+        padding: 20px;
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+    }
+
+    #precioProducto {
+        font-family: 'Power', sans-serif;
+    }
