@@ -3,12 +3,19 @@ document.getElementById('carrito').innerText = carrito.length;
 
 const contenedor = document.getElementById('productos');
 
-async function cargarProductos(categoria = "women's clothing") {
+async function cargarProductos(categoria = 'womens-dresses') {
   contenedor.innerHTML = '<div class="text-center">Cargando productos...</div>';
 
   try {
-    const res = await fetch('https://fakestoreapi.com/products/category/' + encodeURIComponent(categoria));
-    const productos = await res.json();
+    const categoriasCompatibles = {
+      "women's clothing": 'womens-dresses',
+      "men's clothing": 'mens-shirts'
+    };
+    const categoriaApi = categoriasCompatibles[categoria.toLowerCase()] || categoria;
+    const res = await fetch('https://dummyjson.com/products/category/' + encodeURIComponent(categoriaApi));
+    if (!res.ok) throw new Error('No se pudieron cargar los productos');
+    const data = await res.json();
+    const productos = data.products || [];
 
     if (!productos || productos.length === 0) {
       contenedor.innerHTML = '<div class="text-center">No hay productos</div>';
@@ -17,11 +24,12 @@ async function cargarProductos(categoria = "women's clothing") {
 
     contenedor.innerHTML = '';
     productos.forEach(p => {
-      const datos = JSON.stringify({ id: p.id, title: p.title, price: p.price, image: p.image }).replace(/'/g, '&#39;');
+      const imagen = p.thumbnail || p.images?.[0] || '';
+      const datos = JSON.stringify({ id: p.id, title: p.title, price: p.price, image: imagen }).replace(/'/g, '&#39;');
 
       contenedor.innerHTML += `<div class="col-md-3">
                                 <div class="card shadow-sm h-100">
-                                  <img src="${p.image}" class="card-img-top p-3" style="height:200px;object-fit:contain" alt="${p.title}">
+                                  <img src="${imagen}" class="card-img-top p-3" style="height:200px;object-fit:contain" alt="${p.title}">
                                   <div class="card-body d-flex flex-column">
                                     <h6 class="card-title">${p.title}</h6>
                                     <p class="card-text fw-bold">$${p.price}</p>
