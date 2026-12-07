@@ -1,73 +1,64 @@
 @font-face {
     font-family: Danfo;
     src: url(../fonts/Danfo.ttf);
+    font-display: swap;
 }
 @font-face {
     font-family: Power;
     src: url(../fonts/SuperPower.ttf);
+    font-display: swap;
 }
 @font-face {
     font-family: Kawai;
     src: url(../fonts/kawai.ttf);
+    font-display: swap;
 }
 @font-face {
     font-family: Averia;
     src: url(../fonts/AveriaSansLibre-Regular.ttf);
+    font-display: swap;
 }
 
 html {
-    font-size: 16px;
     scroll-behavior: smooth;
 }
 
 body {
-    font-size: 1rem;
-    font-family: 'Averia', cursive;
+    font-family: 'Averia', sans-serif;
+    background: url('../images/hero-background.webp') center / cover no-repeat fixed;
+}
+
+h1 {
+    font-family: 'Kawai', sans-serif;
+    letter-spacing: 5px;
+}
+
+h2, p {
+    font-family: 'Averia', sans-serif;
+}
+
+h1, h2, p,
+#arrowBack, .nav-link,
+#formularios, .card-title {
+    color: #edebdd;
+}
+
+#navbar {
+    background-color: #1b1717;
 }
 
 .navbar-brand {
-    font-family: 'Kawai', cursive;
-    }
-
-h1{
-    font-family: 'Kawai', cursive;
-    letter-spacing: 5px;
+    font-family: 'Kawai', sans-serif;
 }
-    h2{
-    font-family: 'Averia', cursive;
-    }
 
 #inicio {
-    background-image: url('../images/hero-background.jpg');
-    background-size: cover;
-    background-position: center;
-    padding: 100px 0;
-
-}
-    /* Login  */
-#login-container {
-    max-width: 480px;
-    margin: 50px auto;
-    padding: 20px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    background-color: #f9f9f9;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-#mensaje{
-		width:90%;
-		line-height:25px;
-		padding:10px;
-		margin:10px auto;
-	}
-.ocultarBoton{
-	display: none;
+    padding: 100px;
 }
 
-.mostrarBoton{
-	display: block;
+.card {
+    background-color: #1b1717;
 }
-	
+
+#carrito {
+    background-color: #b10100;
+}

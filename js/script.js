@@ -1,7 +1,6 @@
-let usuarios = new Array();
-let j = 0;
+let usuarios = JSON.parse(sessionStorage.getItem('usuarios')) || [];
 
-document.getElementById("formulario").addEventListener("submit", (e) => vaciarFormulario(e));
+document.getElementById("formulario")?.addEventListener("submit", (e) => vaciarFormulario(e));
 let vaciarFormulario = function(e) {
     e.preventDefault();
 
@@ -23,8 +22,7 @@ let vaciarFormulario = function(e) {
     usuario.rol = rol.value;
 
     console.table(usuario);
-    usuarios[j] = usuario;
-    j++;
+    usuarios.push(usuario);
     console.table(usuarios);
     document.querySelectorAll("#formulario input").forEach(element => element.value = '');
     sessionStorage.setItem('usuarios', JSON.stringify(usuarios));
