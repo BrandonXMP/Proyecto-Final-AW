@@ -15,9 +15,9 @@
 <body>
     <div class="container-fluid p-0">
         <div class="row g-0 min-vh-100">
-            <div class="col-md-6 bg-white position-relative d-flex justify-content-center align-items-center p-4">
+            <div id="formularios" class="col-md-6 position-relative d-flex justify-content-center align-items-center p-4">
                 <a href="../index.html" class="back-btn text-dark position-absolute top-0 start-0 m-4" aria-label="Volver">
-                    <span class="material-symbols-outlined">
+                    <span id="arrowBack" class="material-symbols-outlined">
                     arrow_back
                     </span>
                 </a>
@@ -51,8 +51,8 @@
                             </select>
                         </div>
                         <div class="d-flex justify-content-between gap-3">
-                            <button type="button" id="login" class="btn btn-light custom-btn w-50" onclick="window.location.href='../pages/login.html'">Iniciar sesión</button>
                             <button type="submit" class="btn btn-dark custom-btn w-50">Registrarse</button>
+                            <button type="button" id="login" class="btn btn-light custom-btn w-50" onclick="window.location.href='../pages/login.html'">Iniciar sesión</button>
                         </div>
                         
                     </form>
@@ -60,7 +60,7 @@
             </div>
 
         </div>
-
+    </div>
     <script src="../js/sha256.js"></script>
     <script src="../js/bootstrap.bundle.min.js"></script>
     <script src="../js/script.js"></script>

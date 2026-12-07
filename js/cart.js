@@ -1,10 +1,11 @@
+
 const contenido = document.getElementById('contenidoCarrito');
 const vaciar = document.getElementById('vaciarBtn');
 
 function cargarCarrito(){
     const carrito = JSON.parse(sessionStorage.getItem('carrito') || '[]');
 
-    document.getElementById('carrito').innerText = '(' + carrito.length + 'articulos)';
+    document.getElementById('carrito').innerText = '(' + carrito.length + ' articulos)';
     if(carrito.length == 0){
         contenido.innerHTML = '<div class = "alert alert-info">El carrito esta vacio</div>'
         return;
@@ -32,7 +33,7 @@ function cargarCarrito(){
     });
 
     lista += `</div>
-              <div class="mt-3"><h5>Total $${total.toFixed(2)}</h5></div>`
+              <div class="mt-3 text-light"><h5>Total $${total.toFixed(2)}</h5></div>`
     contenido.innerHTML = lista;
 
     document.querySelectorAll('.aumentar').forEach(btn => btn.addEventListener('click', () => {

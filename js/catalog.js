@@ -29,18 +29,20 @@ async function cargarProductos(categoria = 'womens-dresses') {
       const imagen = p.thumbnail || p.images?.[0] || '';
       const datos = JSON.stringify({ id: p.id, title: p.title, price: p.price, image: imagen }).replace(/'/g, '&#39;');
 
-      contenedor.innerHTML += `<div class="col-md-3">
-                                <div class="card shadow-sm h-100">
-                                  <img src="${imagen}" class="card-img-top p-3" style="height:200px;object-fit:contain" alt="${p.title}">
-                                  <div class="card-body d-flex flex-column">
-                                    <h6 class="card-title">${p.title}</h6>
-                                    <p class="card-text fw-bold">$${p.price}</p>
-                                    <div class="mt-auto">
-                                      <button class="btn btn-sm btn-primary w-100 btnAgregar" data-info='${datos}'>Agregar al carrito</button>
+      contenedor.innerHTML += `<div class="col-md-6 col-lg-3">
+                                  <div class="card shadow-sm h-100">
+                                    <img src="${imagen}" class="card-img-top p-3" style="height:200px;object-fit:contain" alt="${p.title}">
+                                    <div class="card-body d-flex flex-column">
+                                      <h6 class="card-title">
+                                        <a href="detalle.html?id=${p.id}" class="stretched-link text-reset text-decoration-none">${p.title}</a>
+                                      </h6>
+                                      <p class="card-text fw-bold">$${p.price}</p>
+                                      <div class="mt-auto">
+                                        <button class="btn btn-sm btn-primary w-100 btnAgregar position-relative" style="z-index:2" data-info='${datos}'>Agregar al carrito</button>
+                                      </div>
                                     </div>
                                   </div>
-                                </div>
-                              </div>`;
+                                </div>`;
     });
 
     document.querySelectorAll('.btnAgregar').forEach(btn => {

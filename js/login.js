@@ -5,13 +5,6 @@ const userData = document.getElementById("usuario");
 const datosUsuario = document.getElementById("datosUsuario");
 document.getElementById("formulario").addEventListener('submit', (e) => ingresar(e));
 
-document.getElementById("cerrarSesion").addEventListener('click', () => {
-    sessionStorage.removeItem('usuarioActual');
-    mensaje.innerText = "Sessión cerrada.";
-    document.getElementById("cerrarSesion").classList.remove("mostrarBoton");
-    datosUsuario.innerHTML = '';
-});
-
 let ingresar = function(e) {
     e.preventDefault();
     
@@ -22,20 +15,18 @@ let ingresar = function(e) {
         const usuario = usuarios.find(usuario => usuario.acceso.email === email && usuario.acceso.password === password);
         if (usuario) {
             mensaje.innerText = "Acceso Correcto";
-            document.getElementById("cerrarSesion").classList.add("mostrarBoton");
-            datosUsuario.innerHTML = `
-                <p><strong>Nombre:</strong> ${usuario.nombre}</p>
-            `;
+            // (quitada la línea de cerrarSesion.classList.add)
+            datosUsuario.textContent = "Nombre: " + usuario.nombre;
             sessionStorage.setItem('usuarioActual', JSON.stringify(usuario));
             verificarRol();
         } else {
             mensaje.innerText = "Usuario o contraseña incorrectos.";
-            document.getElementById("cerrarSesion").classList.remove("mostrarBoton");
+            // (quitada la línea de cerrarSesion.classList.remove)
         }
     } else {
         mensaje.innerText = "No hay usuarios registrados.";
     }
-}; 
+};
 
 function verificarRol() {
     const usuarioActual = JSON.parse(sessionStorage.getItem('usuarioActual')).rol;
@@ -48,8 +39,9 @@ function verificarRol() {
             break;
         case 'cliente':
         window.location.href = '../pages/catalog.html';
-        break;
+            break;
         default:
             mensaje.innerText = "Acceso Correcto";
     }
+    console.log("Rol recibido:", usuarioActual, typeof usuarioActual);
 }
