@@ -1,113 +1,67 @@
-@font-face {
-    font-family: Danfo;
-    src: url(../fonts/Danfo.ttf);
-    font-display: swap;
-}
-@font-face {
-    font-family: Power;
-    src: url(../fonts/SuperPower.ttf);
-    font-display: swap;
-}
-@font-face {
-    font-family: Kawai;
-    src: url(../fonts/kawai.ttf);
-    font-display: swap;
-}
-@font-face {
-    font-family: Averia;
-    src: url(../fonts/AveriaSansLibre-Regular.ttf);
-    font-display: swap;
+#carrito {
+    background-color: #b10100;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Averia', sans-serif;
-    background: url('../images/hero-background.webp') center / cover no-repeat fixed;
-}
-
-h1 {
-    font-family: 'Kawai', sans-serif;
-    letter-spacing: 5px;
-}
-
-h2, p {
-    font-family: 'Averia', sans-serif;
-}
-
-h1, h2, p,
-#arrowBack, .nav-link,
-#formularios, .card-title {
+.cantidad-carrito {
+    display: inline-block;
+    min-width: 40px;
+    text-align: center;
     color: #edebdd;
 }
 
-#navbar {
+.subtotal-carrito {
+    min-width: 100px;
+    text-align: right;
+}
+
+.text-end {
+    color: #1b1717;
+    font-family: 'Power', sans-serif;
+}
+
+#imagenProductoSection,
+#informacionProducto {
+    flex: 1 1 0;
+    border-radius: 20px;
+}
+
+#imagenProductoSection {
     background-color: #1b1717;
 }
 
-.navbar-brand {
-    font-family: 'Kawai', sans-serif;
+#imagenProducto {
+    max-height: 400px;
+    object-fit: contain;
 }
 
-#inicio {
-    padding: 100px;
+#informacionProducto {
+    background-color: #1b171783;
+    padding: 20px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
 }
 
-.card {
-    background-color: #1b1717;
+#precioProducto {
+    font-family: 'Power', sans-serif;
 }
 
-#carrito {
-    background-color: #b10100;
-    }
-        .cantidad-carrito {
-        display: inline-block;
-        min-width: 40px;
-        text-align: center;
-        color: #edebdd;
-    }
-
-    .subtotal-carrito {
-        min-width: 100px;
-        text-align: right;
-    }
-    .text-end {
-        color: #1b1717;
-        font-family: 'Power', sans-serif;
-        
-    }
-
-    #imagenProductoSection,
-    #informacionProducto {
-        flex: 1 1 0;
-        border-radius: 20px;
-    }
-
-    #imagenProductoSection {
-        background-color: #1b1717;
-    }
-
-    #imagenProducto {
-        max-height: 400px;
-        object-fit: contain;
-    }
-
-    #informacionProducto {
-        background-color: #1b171783;
-        padding: 20px;
-        -webkit-backdrop-filter: blur(10px);
-        backdrop-filter: blur(10px);
-    }
-
-    #precioProducto {
-        font-family: 'Power', sans-serif;
-    }
 #footer {
     background-color: #1b1717;
     color: #edebdd;
     padding: 20px 0;
     text-align: center;
     margin-top: auto;
+}
+
+#login-container {
+    max-width: 480px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
