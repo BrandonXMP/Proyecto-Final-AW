@@ -11,7 +11,7 @@ async function cargarProductos(categoria = 'womens-dresses') {
   try {
     const categoriasCompatibles = {
       "women's clothing": 'womens-dresses',
-      "men's clothing": 'mens-shirts'
+      "men's clothing": 'mens-shirts',
     };
     const categoriaApi = categoriasCompatibles[categoria.toLowerCase()] || categoria;
     const res = await fetch('https://dummyjson.com/products/category/' + encodeURIComponent(categoriaApi));
@@ -85,7 +85,7 @@ document.getElementById('filtro').addEventListener('keyup',() => {
   
   document.querySelectorAll('.card').forEach(card => {
     const title = card.querySelector('.card-title').textContent.toLowerCase();
-    card.closest('.col-md-3').style.display = title.includes(texto) ? '' : 'none';
+    card.closest('.col-md-6').style.display = title.includes(texto) ? '' : 'none';
   });
 });
 
